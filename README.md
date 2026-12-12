@@ -20,11 +20,11 @@ Next.js on Cloudflare’s edge, Sanity for content, a publish that goes live eve
   <img alt="Tests" src="https://img.shields.io/badge/tests-461%20unit%20%C2%B7%20e2e-0a0c0e?style=flat-square&labelColor=8a1c32" />
 </p>
 
-### [Watch the live demo](https://kazirise.com/showcase)
+### [Watch the demo](docs/readme/tour.mp4)
 
-<a href="https://kazirise.com/showcase"><img src="docs/readme/hero.gif" alt="The KAZI RISE product tour, architecture chapter: requests travel from the reader through the edge worker to the Next.js Worker, R2 caches, Sanity and the scores feed" width="960" /></a>
+<a href="docs/readme/tour.mp4"><img src="docs/readme/hero.gif" alt="The KAZI RISE product tour, architecture chapter: requests travel from the reader through the edge worker to the Next.js Worker, R2 caches, Sanity and the scores feed" width="960" /></a>
 
-<sub>The self-playing product tour at <code>/showcase</code>, chapter 5 of 7: where each request is answered. Sample data only. <a href="docs/readme/tour.mp4">Watch the full tour as video</a>.</sub>
+<sub>The self-playing product tour at <code>/showcase</code>, chapter 5 of 7: where each request is answered. Sample data only. <a href="docs/readme/tour.mp4">Watch the full tour (2 minutes)</a>.</sub>
 
 [Numbers](#by-the-numbers) · [Why](#why-it-exists) · [Tour](#the-tour) · [Architecture](#architecture) · [System design](#system-design) · [Publishing](#publish-to-live-in-under-a-minute) · [Two desks](#two-desks-one-data-layer) · [Security](#security-and-trust) · [How it was built](#how-it-was-built) · [Decisions](#key-decisions) · [Deep dives](#deep-dives)
 
@@ -81,7 +81,7 @@ The same parts make a sports publishing platform, not just one magazine. What ex
 
 ## The tour
 
-The demo at [`/showcase`](https://kazirise.com/showcase) plays the product on its own in seven chapters: a pretend pointer hovers, clicks menus and switches leagues, and an animated system diagram shows where each request is answered. Every frame is a pure function of time, so it never drifts, and 21 unit tests check its clock.
+The demo at `/showcase` ([video](docs/readme/tour.mp4)) plays the product on its own in seven chapters: a pretend pointer hovers, clicks menus and switches leagues, and an animated system diagram shows where each request is answered. Every frame is a pure function of time, so it never drifts, and 21 unit tests check its clock.
 
 <table>
   <tr>
