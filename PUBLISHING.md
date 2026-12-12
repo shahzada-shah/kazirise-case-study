@@ -9,7 +9,7 @@ Steps for putting this folder on GitHub as a public repo. Nothing here is publis
 ## 2. Fill in the About box (gear icon on the repo page)
 
 - **Description:** Architecture case study of KAZI RISE, an edge-first sports magazine: Next.js 16 on Cloudflare Workers, tag-based caching in R2, Sanity, publish to live in under a minute.
-- **Website:** https://kazirise.com/showcase (live once the showcase PR is merged to main)
+- **Website:** leave empty for now. Once the showcase ships to kazirise.com, set it to https://kazirise.com/showcase and change the three "Watch the demo" links in README.md from docs/readme/tour.mp4 to that URL.
 - **Topics:** `nextjs` `react` `typescript` `cloudflare-workers` `sanity` `supabase` `threejs` `edge-computing` `isr` `sports` `media` `case-study` `ai-assisted-development` `system-design` `software-architecture` `caching`
 
 ## 3. Social preview
