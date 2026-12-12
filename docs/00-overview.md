@@ -2,7 +2,7 @@
 
 KAZI RISE is an independent sports magazine from New York City with the tagline “Sports without permission.” It covers college and pro, women’s and men’s leagues, plus combat sports, motorsport and baseball, with live scores across the site.
 
-It is built and run as a product by one developer leading AI coding agents, on a small budget, with every merge to `main` deploying to production.
+The software is built by one developer leading AI coding agents, on a small budget, with every merge to `main` deploying to production. The stories are reported, written and edited by the magazine's writers and editors.
 
 **What a reader gets**
 
