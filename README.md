@@ -262,7 +262,7 @@ The phone site is its own product, not the desktop page squeezed down. Both desk
 
 ## How it was built
 
-One developer, leading AI coding agents, shipping small pull requests to a live site.
+One developer, leading AI coding agents on the code, shipping small pull requests to a live site. The agents build the software only. Every story on KAZI RISE is reported, written and edited by the magazine's writers and editors.
 
 - **Velocity.** 43 merged PRs in seven weeks, 171 commits in November alone.
 - **CI on every push and PR.** Lint, typecheck, 461 unit tests, a production Next build, and Playwright end-to-end tests.

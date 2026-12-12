@@ -1,6 +1,6 @@
 # 07 · Leading AI coding agents
 
-One developer directs AI coding agents and owns every merge.
+One developer directs AI coding agents on the code and owns every merge. The agents never write or edit the magazine's stories; writers and editors do.
 
 **The rules file.** `AGENTS.md` is the agents’ operating manual: commands, where things live, and hard rules. Examples: no em dashes or emoji glyphs in copy, tooltips through one themed component, routes only from the route map, secrets server-only, no middleware, two desks never merged, and exactly what may be cached.
 
